@@ -30,7 +30,7 @@ public class PokeApiConfig internal constructor() {
     public var cachePolicy: CachePolicy = CachePolicy.CacheFirst
 
     /** Sent with every request. PokeAPI asks API consumers to identify themselves. */
-    public var userAgent: String = "pokeapi-kotlin/1.0.0 (+https://github.com/halilozel1903/pokeapi-kotlin)"
+    public var userAgent: String = "pokeapi-kotlin/1.1.0 (+https://github.com/halilozel1903/pokeapi-kotlin)"
 
     /** Timeout of one request, in milliseconds. */
     public var requestTimeoutMillis: Long = 30_000
