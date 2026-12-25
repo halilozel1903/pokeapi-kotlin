@@ -5,10 +5,10 @@
 <p align="center">
   <a href="https://github.com/halilozel1903/pokeapi-kotlin/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/pokeapi-kotlin/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://jitpack.io/#halilozel1903/pokeapi-kotlin"><img src="https://jitpack.io/v/halilozel1903/pokeapi-kotlin.svg" alt="JitPack"></a>
-  <img src="https://img.shields.io/badge/Kotlin-2.4-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.4">
+  <img src="https://img.shields.io/badge/Kotlin-2.5-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin 2.5">
   <img src="https://img.shields.io/badge/PokeAPI-v2-EF5350" alt="PokeAPI v2">
   <img src="https://img.shields.io/badge/Ktor-3.6-087CFA?logo=ktor&logoColor=white" alt="Ktor 3.6">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.09-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-BOM%202026.12-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
   <img src="https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white" alt="minSdk 24">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
 </p>
@@ -100,13 +100,13 @@ Then the dependency:
 
 ```kotlin
 dependencies {
-    implementation("com.github.halilozel1903.pokeapi-kotlin:pokeapi:1.0.0")
+    implementation("com.github.halilozel1903.pokeapi-kotlin:pokeapi:1.1.0")
 
     // Optional: Jetpack Compose helpers (type chips, stat bars, evolution views, matchup grid).
-    implementation("com.github.halilozel1903.pokeapi-kotlin:pokeapi-compose:1.0.0")
+    implementation("com.github.halilozel1903.pokeapi-kotlin:pokeapi-compose:1.1.0")
 
     // Optional: use OkHttp instead of Ktor's CIO engine.
-    implementation("io.ktor:ktor-client-okhttp:3.6.0")
+    implementation("io.ktor:ktor-client-okhttp:3.6.3")
 }
 ```
 
@@ -274,13 +274,24 @@ PokeAPI is free and run by volunteers. Its [fair use policy](https://pokeapi.co/
 | `pokeapi-compose` | Jetpack Compose: type chips, icons and colors, stat bars, evolution views, matchup grid. Published as `pokeapi-compose` |
 | `sample` | The Pokédex app for phones and tablets, with screenshot scenes |
 
+## Requirements
+
+- Android with `minSdk` 24 or higher
+- `compileSdk` 37.1 or higher (Compose BOM 2026.12 asks for it)
+- For the pure Kotlin module: any JVM or Android project on Java 17
+- To build this repository: JDK 17 or newer and Android SDK 37.2; the Gradle wrapper downloads the rest
+
 ## Tech stack
 
-Kotlin 2.4 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.4 with built-in Kotlin · Gradle 9.6 · Jetpack Compose (BOM 2026.09) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
+Kotlin 2.5 · Ktor 3.6 (CIO, OkHttp) · kotlinx.serialization · kotlinx.coroutines · AGP 9.5 with built-in Kotlin · Gradle 9.9 · Jetpack Compose (BOM 2026.12) · Material 3 · Coil 3 (sample) · GitHub Actions with Android emulators
 
 ## Legal
 
 Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and Game Freak. This project is not affiliated with or endorsed by them. Data comes from [PokeAPI](https://pokeapi.co); sprite urls point to PokeAPI's sprites repository. The screenshots show data and official artwork loaded from PokeAPI; this repository does not otherwise include Pokémon artwork.
+
+## Contributing
+
+Issues and pull requests are welcome. Please run `./gradlew test` before opening a PR.
 
 ## License
 
