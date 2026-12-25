@@ -97,7 +97,7 @@ object Repositories {
         // Shares OkHttp with Coil.
         engine = OkHttp.create()
         cache = PokeApiCache.memory() + PokeApiCache.disk(File(context.cacheDir, "pokeapi"))
-        userAgent = "pokeapi-kotlin-sample/1.0.0 (+https://github.com/halilozel1903/pokeapi-kotlin)"
+        userAgent = "pokeapi-kotlin-sample/1.1.0 (+https://github.com/halilozel1903/pokeapi-kotlin)"
         this.retries = retries
     }
 
